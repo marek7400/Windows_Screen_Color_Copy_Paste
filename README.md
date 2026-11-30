@@ -1,6 +1,6 @@
 If we run the watchercolorpicker.exe file in Startup, it will attempt to intercept calls to the system ColorPicker and activate our enhanced version. 
 
-(This trick doesn't work for Word and similar programs, which have their own color pickers—but it is possible to write a separate watcher.exe for Word.)
+(This trick doesn't work for Word and similar programs, which have their own color pickers—but it is possible to write a separate watcher.exe and special version WindowsScreenColorCopyPaste.exe for Word.)
 
 version WindowsScreenColorCopyPaste.exe (not standalone)
 
