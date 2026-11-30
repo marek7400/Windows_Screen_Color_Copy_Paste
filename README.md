@@ -1,3 +1,7 @@
+If we run the watchercolorpicker.exe file in Startup, it will attempt to intercept calls to the system ColorPicker and activate our enhanced version. 
+
+(This trick doesn't work for Word and similar programs, which have their own color pickers—but it is possible to write a separate watcher.exe for Word.)
+
 VIDEO:
 
 # https://www.youtube.com/watch?v=BFuy-UtL7Sg <br>
