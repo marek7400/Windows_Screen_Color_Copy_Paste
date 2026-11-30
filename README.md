@@ -2,6 +2,8 @@ If we run the watchercolorpicker.exe file in Startup, it will attempt to interce
 
 (This trick doesn't work for Word and similar programs, which have their own color pickers—but it is possible to write a separate watcher.exe for Word.)
 
+version WindowsScreenColorCopyPaste.exe (not standalone)
+
 VIDEO:
 
 # https://www.youtube.com/watch?v=BFuy-UtL7Sg <br>
