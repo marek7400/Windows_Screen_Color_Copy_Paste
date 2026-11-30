@@ -4,6 +4,21 @@ If we run the watchercolorpicker.exe file in Startup, it will attempt to interce
 
 version WindowsScreenColorCopyPaste.exe (not standalone)
 
+if watcher dont see main program try watcher.exe --profile standard --picker "C:\WindowsScreenColorCopyPaste\WindowsScreenColorCopyPaste.exe"
+
+
+If you built Nuitka as a standalone application, the executable file alone isn't enough. The C:\WindowsScreenColorCopyPaste\ folder must also contain all the DLLs from WindowsScreenColorCopyPaste.dist. If you only copied the executable file, the watcher will launch it, but the picker will crash immediately.
+
+bulid exe:
+
+pin install nuitka
+
+python -m nuitka --standalone --windows-disable-console --enable-plugin=pyside6 --include-data-file=icon.ico=icon.ico --windows-icon-from-ico=icon.ico --output-dir=build --output-filename=WindowsScreenColorCopyPaste.exe --remove-output --assume-yes-for-downloads WindowsScreenColorCopyPaste_patched.py
+
+python -m nuitka --standalone --windows-disable-console --output-dir=build --output-filename=watcher.exe --remove-output --assume-yes-for-downloads watcher.py
+
+
+
 VIDEO:
 
 # https://www.youtube.com/watch?v=BFuy-UtL7Sg <br>
